@@ -8,7 +8,9 @@
     "dev": "node --watch src/server.js",
     "test": "jest",
     "test:coverage": "jest --coverage",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "docker:build": "docker build -t encurtador-url .",
+    "docker:run": "docker run --rm -p 3000:3000 --name encurtador-url encurtador-url"
   },
   "engines": {
     "node": ">=20"
