@@ -15,8 +15,7 @@ npm start
 
 Ou com Docker:
 
-docker build -t encurtador-url .
-docker run -p 3000:3000 encurtador-url
+docker compose up --build
 
 Acesse http://localhost:3000.
 
